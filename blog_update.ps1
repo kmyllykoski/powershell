@@ -75,7 +75,7 @@ Get-ChildItem -Path "D:\blog_live\" -File |
         else 
         {
             # append header to html
-            $html += [Environment]::NewLine + "<h1>$Header</h1>" + [Environment]::NewLine
+            $html += [Environment]::NewLine + "<h2>$Header</h2>" + [Environment]::NewLine
 
             # append date of blog post to html
             $formattedDate = $DateToPublish.ToString("yyyy-MM-dd")
